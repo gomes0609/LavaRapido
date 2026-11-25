@@ -8,8 +8,7 @@
       <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-        <meta name="description"
-          content="Fast Splash — Agendamento e acompanhamento em tempo real para serviços de lava-rápido.">
+        <meta name="description" content="Fast Splash — Agendamento e acompanhamento em tempo real para serviços de lava-rápido."> 
         <title>Fast Splash — Lava-rápido</title>
 
   <!-- Fontes do Google -->
